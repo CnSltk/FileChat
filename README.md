@@ -2,7 +2,7 @@
 
 Chat with your PDFs. Upload a document, ask questions about it, and get answers based on what's actually inside it.
 
-> 🚧 **Work in progress:** PDF upload and storage work now. The question-answering (RAG) part is being built.
+> **Work in progress:** PDF upload and storage work now. The question-answering (RAG) part is being built.
 
 ## How it works
 1. You upload a PDF.
